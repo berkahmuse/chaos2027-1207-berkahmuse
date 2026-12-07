@@ -3,6 +3,7 @@
 One forecast line, at most 140 characters, written to /output/entry.txt.
 Scene: credit crunch reaches the pawnshop counter, where a wedding ring
 stops being a promise and becomes a daily gram price.
+Gate check: the line is 128 characters, inside the 140 cap.
 """
 
 from pathlib import Path
